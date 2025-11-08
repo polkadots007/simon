@@ -1,0 +1,68 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.game-view {
+    background-color: #011f3f;
+}
+
+h1 {
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+    font-size: 3rem;
+    margin: 4rem 0 6rem 0;
+    color: #fef2bf;
+}
+
+.btn {
+    width: 12rem;
+    height: 12rem;
+    border: 10px solid black;
+    border-radius: 3rem;
+    text-align: center;
+    margin: 20px;
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.pressed {
+    box-shadow: 0 0 40px grey;
+    background-color: grey;
+}
+
+.wrong{
+    background-color: red;
+}
+
+@media screen and (min-width: 980px){
+    .box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 980px){
+    .box {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+            text-align: center;
+    }
+}
