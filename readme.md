@@ -1,4 +1,4 @@
-Game rules
+Game rules -- https://polkadots007.github.io/simon/
 
 1. At the start, Simon's game will randomly give you a signal ( one color will pop up).
 
